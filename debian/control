@@ -12,12 +12,12 @@ Architecture: all
 Priority: important
 Essential: yes
 Depends:
- hildon-meta-core (>= 2.19),
+ hildon-meta-core (>= 2.20),
  hildon-input-meta,
  hildon-connectivity-rtcom,
  hildon-connectivity-location,
  hildon-application-manager-settings-standard (>= 44),
- hildon-application-manager (>= 2.4.10),
+ hildon-application-manager (>= 2.4.13),
  hildon-plugins-notify-sv,
  maemo-audio,
  maemo-input-sounds,
